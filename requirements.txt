@@ -19,9 +19,9 @@ anyio==4.15.1
     #   watchfiles
 bcrypt==5.0.0
     # via -r requirements.in
-boto3==1.44.3
+boto3==1.44.14
     # via -r requirements.in
-botocore==1.44.6
+botocore==1.44.18
     # via
     #   boto3
     #   s3transfer
@@ -45,7 +45,7 @@ email-validator==2.3.0
     # via
     #   fastapi
     #   pydantic
-fastapi[standard]==0.163.1
+fastapi[standard]==0.165.0
     # via -r requirements.in
 fastapi-cli[standard]==0.0.32
     # via fastapi
@@ -70,7 +70,7 @@ httpcore2==2.16.0
     # via httpx2
 httptools==0.9.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   fastapi
     #   fastapi-cloud-cli
@@ -192,7 +192,7 @@ six==1.17.0
     # via python-dateutil
 sqladmin==0.32.0
     # via -r requirements.in
-sqlalchemy[asyncio]==2.1.8
+sqlalchemy[asyncio]==2.1.9
     # via
     #   -r requirements.in
     #   alembic
@@ -212,21 +212,17 @@ typer==0.27.3
 typing-extensions==4.16.0
     # via
     #   alembic
-    #   anyio
     #   fastapi
-    #   httpx2
     #   opentelemetry-api
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-    #   psycopg
     #   pydantic
     #   pydantic-core
     #   pydantic-extra-types
     #   pydantic-settings
     #   rich-toolkit
     #   sqlalchemy
-    #   starlette
     #   typing-inspection
 typing-inspection==0.4.4
     # via
@@ -238,7 +234,7 @@ urllib3==2.8.0
     #   botocore
     #   requests
     #   sentry-sdk
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
     # via
     #   -r requirements.in
     #   fastapi
